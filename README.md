@@ -129,3 +129,7 @@ Proyek ini dimulai dari pembuatan QR dengan logo Qilo One "seperti contoh QR Piz
 - *Scanning-robust aesthetic QR codes* (penyesuaian luminansi per modul): https://arxiv.org/abs/1803.02280
 - Paten US9760820, *Method for generating color QR code*
 - Paten US10755153 (modulasi Gaussian pada modul)
+
+## Lisensi
+
+Kode berlisensi MIT. Logo dan merek pada folder `examples/` tidak termasuk dalam lisensi ini.
