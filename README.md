@@ -8,6 +8,20 @@ Alat untuk membuat QR code artistik yang gambarnya **terbentuk dari titik-titik 
 | `photo_qr.py` | Foto berwarna, isi apa saja **termasuk QRIS** | Foto utuh, hanya titik tengah tiap modul yang terang-gelapnya digeser seperlunya (kamuflase) | Tidak diubah sama sekali |
 | `check.py` | Semua hasil | Uji decode galeri + simulasi kamera HP dengan ZXing dan WeChat | |
 
+## Contoh hasil
+
+Keempat QR ini membuka halaman repo ini. Coba pindai dengan kamera HP.
+
+| Roket | Kucing |
+|---|---|
+| ![QR roket](examples/contoh-roket.png) | ![QR kucing](examples/contoh-kucing.png) |
+
+| Kopi | Gunung |
+|---|---|
+| ![QR kopi](examples/contoh-kopi.png) | ![QR gunung](examples/contoh-gunung.png) |
+
+Gambar sumbernya ada di `examples/logo-*.png`.
+
 Contoh hasil `logo_qr.py` ada di folder [`examples/`](examples/): Qilo One (warna logo asli), kosewa, QiloBite, QiloWash, Jastify, dan Sinara (warna diganti lewat `--palette` supaya cukup gelap untuk pemindai).
 
 ## Instalasi
@@ -132,4 +146,4 @@ Proyek ini dimulai dari pembuatan QR dengan logo Qilo One "seperti contoh QR Piz
 
 ## Lisensi
 
-Kode berlisensi MIT. Logo dan merek pada folder `examples/` tidak termasuk dalam lisensi ini.
+Kode berlisensi MIT. Logo dan merek usaha pada folder `examples/` tidak termasuk dalam lisensi ini. Gambar contoh roket, kucing, kopi, dan gunung boleh dipakai bebas.
